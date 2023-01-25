@@ -1,4 +1,4 @@
-### Overview
+## Overview
 
 `<lm-layout></lm-layout>`
 
@@ -6,7 +6,7 @@ The layout is a way to wrap certain elements and only make them visible when a s
 
 It is worth noting that only one layout may be anabled at a time.
 
-### HTML Properties
+## HTML Properties
 
 <table>
   <tr>
@@ -27,7 +27,7 @@ It is worth noting that only one layout may be anabled at a time.
   </tr>
 </table>
 
-### JavaScript Properties
+## JavaScript Properties
 
 These properties can be retrieved or set after retrieving the page element using standard JavaScript, such as document.getElementById().
 
@@ -50,7 +50,7 @@ These properties can be retrieved or set after retrieving the page element using
   </tr>
 </table>
 
-### JavaScript Methods
+## JavaScript Methods
 
 These methods can be called after retrieving the page element using standard JavaScript, such as document.getElementById().
 

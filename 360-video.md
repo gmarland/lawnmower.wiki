@@ -82,6 +82,11 @@ These methods can be called after retrieving the page element using standard Jav
     <th>Description</th>
   </tr>
   <tr>
+    <td>getSceneObject</td>
+    <td></td>
+    <td>This returns the three.js Group object that is used with the scene.</td>
+  </tr>
+  <tr>
     <td>play</td>
     <td></td>
     <td>Calling this starts the video playing. It will automatically start the video and hide all other element</td>
@@ -116,11 +121,6 @@ These methods can be listened for using addEventListener after finding the eleme
   <tr>
     <th>Event Name</th>
     <th>Description</th>
-  </tr>
-  <tr>
-    <td>getSceneObject</td>
-    <td></td>
-    <td>This returns the three.js Group object that is used with the scene.</td>
   </tr>
   <tr>
     <td>click</td>

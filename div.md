@@ -1,6 +1,6 @@
 This is the main tool for creating layouts in the VR scene. It works much like a regular HTML div but generates itself within a 3D environment.
 
-#### HTML Properties
+### HTML Properties
 
 <table>
   <tr>
@@ -96,7 +96,7 @@ This is the main tool for creating layouts in the VR scene. It works much like a
   </tr>
 </table>
 
-#### JavaScript Properties
+### JavaScript Properties
 
 These properties can be retrieved or set after retrieving the page element using standard JavaScript, such as document.getElementById().
 
@@ -194,7 +194,7 @@ These properties can be retrieved or set after retrieving the page element using
   </tr>
 </table>
 
-#### JavaScript Methods
+### JavaScript Methods
 
 These methods can be called after retrieving the page element using standard JavaScript, such as document.getElementById().
 

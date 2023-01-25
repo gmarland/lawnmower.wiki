@@ -8,13 +8,13 @@ The text element is a way to display text blocks in a VR environment. The can ei
 
 The contents for the text block are defined as part of tag body. An example may look as follows:
 
-`
-<lm-text>
+<pre>
+&lt;lm-text&gt;
     This is the body.
 
     To this text block.
-</lm-text>
-`
+&lt;/lm-text&gt;
+</pre>
 
 This will lay the content out with the line breaks as defined. Inline styling is not currently supported.
 

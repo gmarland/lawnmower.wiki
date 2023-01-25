@@ -18,6 +18,16 @@ lm-document is the root element for the VR layout. This must be the root element
     <td>none</td>
   </tr>
   <tr>
+    <td>skybox-color</td>
+    <td>The color of the skybox/background in the rendered scene.</td>
+    <td>#efefef</td>
+  </tr>
+  <tr>
+    <td>skybox-opacity</td>
+    <td>The opacity of the skybox the scene is rendered into. This can vary between 0 (transoarent) to 1 (opaque)</td>
+    <td>1</td>
+  </tr>
+  <tr>
     <td>default-placement-location</td>
     <td>The distance root elements are placed from the camera it a position is not defined</td>
     <td>500</td>

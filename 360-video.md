@@ -4,7 +4,7 @@
 
 The 360 video element is a way to display 350 videos in a VR environment. The can either be placed directly into a lm-document and is not affected by being placed in a lm-div or lm-modal.
 
-### HTML Properties
+## HTML Properties
 
 <table>
   <tr>

@@ -1,10 +1,10 @@
-### Overview
+## Overview
 
 `<lm-document></lm-document>`
 
 lm-document is the root element for the VR layout. This must be the root element which all other lawnmower elements sit under.
 
-### HTML Properties
+## HTML Properties
 
 <table>
   <tr>
@@ -69,7 +69,7 @@ lm-document is the root element for the VR layout. This must be the root element
   </tr>
 </table>
 
-### JavaScript Properties
+## JavaScript Properties
 
 These properties can be retrieved or set after retrieving the page element using standard JavaScript, such as document.getElementById().
 
@@ -136,7 +136,7 @@ These properties can be retrieved or set after retrieving the page element using
   </tr>
 </table>
 
-### JavaScript Methods
+## JavaScript Methods
 
 These methods can be called after retrieving the page element using standard JavaScript, such as document.getElementById().
 

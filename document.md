@@ -1,6 +1,6 @@
 ### Overview
 
-<lm-document></lm-document>
+`<lm-document></lm-document>`
 
 lm-document is the root element for the VR layout. This must be the root element which all other lawnmower elements sit under.
 

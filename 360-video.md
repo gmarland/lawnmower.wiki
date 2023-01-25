@@ -118,6 +118,11 @@ These methods can be listened for using addEventListener after finding the eleme
     <th>Description</th>
   </tr>
   <tr>
+    <td>getSceneObject</td>
+    <td></td>
+    <td>This returns the three.js Group object that is used with the scene.</td>
+  </tr>
+  <tr>
     <td>click</td>
     <td>This event is fired whenever this video is clicked within a scene.</td>
   </tr>

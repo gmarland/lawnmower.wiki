@@ -211,7 +211,7 @@ These methods can be called after retrieving the page element using standard Jav
   <tr>
     <td>getSceneObject</td>
     <td></td>
-    <td>This returns the three.js Group object that is used with the scene</td>
+    <td>This returns the three.js Group object that is used with the scene.</td>
   </tr>
   <tr>
     <td>append</td>

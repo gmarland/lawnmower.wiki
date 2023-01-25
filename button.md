@@ -9,11 +9,11 @@ The button element is a way to display buttons in a VR environment and currently
 The text contents for the button are defined as part of tag body. An example may look as follows:
 
 <pre>
-  &lt;lm-button&gt;
+&lt;lm-button&gt;
     This is the body.
 
     To this text block.
-  &lt;/lm-button&gt;
+&lt;/lm-button&gt;
 </pre>
 
 This will lay the content out with the line breaks as defined. Inline styling is not currently supported.

@@ -36,3 +36,7 @@ Beloe is a simple example layout. Remember though, every document must start and
 	&lt;/div&gt;
 &lt;/lm-document&gt;
 </pre>
+
+Finally, this library is using three.js under the hood, calling `getSceneObject()` on any element will return the three.js group in the scene for you to manipulate directly.
+
+Please leave feeback for any bugs you find or suggestions to make better!

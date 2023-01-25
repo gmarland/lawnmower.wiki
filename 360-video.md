@@ -1,4 +1,4 @@
-### Overview
+## Overview
 
 `<lm-360video></lm-360video>`
 
@@ -39,7 +39,7 @@ The 360 video element is a way to display 350 videos in a VR environment. The ca
   </tr>
 </table>
 
-### JavaScript Properties
+## JavaScript Properties
 
 These properties can be retrieved or set after retrieving the page element using standard JavaScript, such as document.getElementById().
 
@@ -71,7 +71,7 @@ These properties can be retrieved or set after retrieving the page element using
   </tr>
 </table>
 
-### JavaScript Methods
+## JavaScript Methods
 
 These methods can be called after retrieving the page element using standard JavaScript, such as document.getElementById().
 
@@ -108,7 +108,7 @@ These methods can be called after retrieving the page element using standard Jav
   </tr>
 </table>
 
-### JavaScript Events
+## JavaScript Events
 
 These methods can be listened for using addEventListener after finding the element using standard JavaScript, such as document.getElementById().
 

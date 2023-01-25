@@ -1,3 +1,7 @@
+### Overview
+
+`<lm-div></lm-div>`
+
 This is the main tool for creating layouts in the VR scene. It works much like a regular HTML div but generates itself within a 3D environment.
 
 ### HTML Properties

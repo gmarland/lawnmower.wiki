@@ -4,7 +4,7 @@
 
 The text element is a way to display text blocks in a VR environment. The can either be placed directly into a lm-document, lm-div or lm-modal.
 
-### Inner HTML
+## Inner HTML
 
 The contents for the text block are defined as part of tag body. An example may look as follows:
 

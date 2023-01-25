@@ -4,7 +4,7 @@
 
 The video element is a way to display videos in a VR environment. The can either be placed directly into a lm-document, lm-div or lm-modal. They can be displayed inline, automatically pop out as part of a build in modal dialog or play in 360.
 
-#### HTML Properties
+### HTML Properties
 
 <table>
   <tr>
@@ -60,7 +60,7 @@ The video element is a way to display videos in a VR environment. The can either
   </tr>
 </table>
 
-#### JavaScript Properties
+### JavaScript Properties
 
 These properties can be retrieved or set after retrieving the page element using standard JavaScript, such as document.getElementById().
 
@@ -113,7 +113,7 @@ These properties can be retrieved or set after retrieving the page element using
   </tr>
 </table>
 
-#### JavaScript Methods
+### JavaScript Methods
 
 These methods can be called after retrieving the page element using standard JavaScript, such as document.getElementById().
 
@@ -145,7 +145,7 @@ These methods can be called after retrieving the page element using standard Jav
   </tr>
 </table>
 
-#### JavaScript Events
+### JavaScript Events
 
 These methods can be listened for using addEventListener after finding the element using standard JavaScript, such as document.getElementById().
 

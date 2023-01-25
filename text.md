@@ -1,4 +1,4 @@
-### Overview
+## Overview
 
 `<lm-text></lm-text>`
 
@@ -18,7 +18,7 @@ The contents for the text block are defined as part of tag body. An example may 
 
 This will lay the content out with the line breaks as defined. Inline styling is not currently supported.
 
-### HTML Properties
+## HTML Properties
 
 <table>
   <tr>
@@ -99,7 +99,7 @@ This will lay the content out with the line breaks as defined. Inline styling is
   </tr>
 </table>
 
-### JavaScript Properties
+## JavaScript Properties
 
 These properties can be retrieved or set after retrieving the page element using standard JavaScript, such as document.getElementById().
 
@@ -186,7 +186,7 @@ These properties can be retrieved or set after retrieving the page element using
   </tr>
 </table>
 
-### JavaScript Methods
+## JavaScript Methods
 
 These methods can be called after retrieving the page element using standard JavaScript, such as document.getElementById().
 
@@ -203,7 +203,7 @@ These methods can be called after retrieving the page element using standard Jav
   </tr>
 </table>
 
-### JavaScript Events
+## JavaScript Events
 
 These methods can be listened for using addEventListener after finding the element using standard JavaScript, such as document.getElementById().
 

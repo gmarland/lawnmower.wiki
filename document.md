@@ -158,22 +158,22 @@ These methods can be called after retrieving the page element using standard Jav
   </tr>
   <tr>
     <td>getScene</td>
-    <td>/td>
+    <td></td>
     <td>Returns the three.js scene that lawnmowerjs is rendering</td>
   </tr>
   <tr>
     <td>getRenderer</td>
-    <td>/td>
+    <td></td>
     <td>Returns the lawnmwerjs renderer that is used to build the three.js scene</td>
   </tr>
   <tr>
     <td>getCamera</td>
-    <td>/td>
+    <td></td>
     <td>Returns the lawnmwerjs camera that is used to view the three.js scene</td>
   </tr>
   <tr>
     <td>getLighting</td>
-    <td>/td>
+    <td></td>
     <td>Returns the lawnmwerjs lighting system that is used in the three.js scene</td>
   </tr>
   <tr>

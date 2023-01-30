@@ -1,6 +1,6 @@
-Welcome to the lawnmowerJS wiki!
+Welcome to the lawnmower wiki!
 
-lawnmowerJS is a collection of web-components that when put together render a VR scene. They are framework independent and work much like any other DOM element. You can call them with JavaScript and set properties, listen for events and call methods.
+lawnmower is a collection of web-components that when put together render a VR scene. They are framework independent and work much like any other DOM element. You can call them with JavaScript and set properties, listen for events and call methods.
 
 Each tag described starts with lm, such as &lt;lm-div&gt;&lt;/lm-div&gt; and try to be analogous to their HTML counterpart when rendered into 3D.
 
